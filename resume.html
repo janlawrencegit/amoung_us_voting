@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jan Lawrence A. Salazar</title>
+<style>
+@page {
+  size: letter;
+  margin: 0.28in 0.38in 0.05in 0.38in;
+}
+
+@media print {
+  html, body {
+    height: 10.64in;
+    overflow: hidden;
+  }
+  body {
+    transform: scale(0.948);
+    transform-origin: top left;
+    width: 105.5%;
+  }
+  .body-table,
+  .body-table tr,
+  .body-table td {
+    page-break-inside: avoid;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.1pt;
+  line-height: 1.38;
+  color: #1c1e26;
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ── HEADER ── */
+.hdr {
+  background: #1a2744;
+  padding: 18px 32px 14px;
+  width: 100%;
+}
+.hdr-inner {
+  width: 100%;
+}
+.hdr-name {
+  font-size: 22pt;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.hdr-name span { color: #c9a84c; }
+.hdr-role {
+  font-size: 8pt;
+  font-weight: 700;
+  color: #c9a84c;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.hdr-contact-table { border-collapse: collapse; }
+.hdr-contact-table td {
+  padding: 1px 18px 1px 0;
+  font-size: 7.8pt;
+  color: rgba(255,255,255,0.8);
+  vertical-align: middle;
+}
+.dot {
+  display: inline-block;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: #c9a84c;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.badge {
+  background: #c9a84c;
+  color: #1a2744;
+  text-align: center;
+  padding: 8px 16px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.badge-lbl {
+  font-size: 6.5pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  display: block;
+}
+.badge-val {
+  font-size: 16pt;
+  font-weight: 700;
+  line-height: 1;
+  display: block;
+}
+
+/* ── BODY TABLE ── */
+.body-table {
+  width: 100%;
+  border-collapse: collapse;
+  vertical-align: top;
+  min-height: calc(10.64in - 1.1in);
+}
+.col-side {
+  width: 228px;
+  background: #f4f5f8;
+  border-right: 1px solid #dde1ea;
+  padding: 14px 14px 8px;
+  vertical-align: top;
+}
+.col-main {
+  padding: 14px 24px 6px 20px;
+  vertical-align: top;
+}
+
+/* ── SECTION HEADINGS ── */
+.sh {
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1a2744;
+  border-bottom: 2px solid #1a2744;
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+  margin-top: 11px;
+}
+.sh:first-child { margin-top: 0; }
+
+/* ── SKILLS ── */
+.sk-cat { margin-bottom: 6px; }
+.sk-cat-name {
+  font-size: 6.8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555a6e;
+  margin-bottom: 3px;
+}
+.sk-tags { line-height: 1.75; }
+.sk-tag {
+  display: inline-block;
+  font-size: 7pt;
+  background: #1a2744;
+  color: #fff;
+  padding: 1px 7px 2px;
+  border-radius: 2px;
+  margin: 0 2px 2px 0;
+}
+.sk-tag.hi {
+  background: #c9a84c;
+  color: #1a2744;
+  font-weight: 700;
+}
+
+/* ── EDUCATION ── */
+.edu { margin-bottom: 8px; }
+.edu-deg { font-size: 8pt; font-weight: 700; color: #1c1e26; line-height: 1.3; }
+.edu-school { font-size: 7.5pt; color: #2255c4; font-weight: 600; }
+.edu-yr { font-size: 7pt; color: #888; margin-top: 1px; }
+.edu-honor { font-size: 7pt; font-weight: 700; color: #c9a84c; margin-top: 2px; }
+
+/* ── ACHIEVEMENTS ── */
+.ach { padding-left: 9px; border-left: 2.5px solid #c9a84c; margin-bottom: 6px; }
+.ach-t { font-size: 7.8pt; font-weight: 700; color: #1c1e26; }
+.ach-s { font-size: 7pt; color: #888; }
+
+/* ── TRAININGS ── */
+.tr-item {
+  font-size: 7.1pt;
+  color: #555a6e;
+  padding: 1px 0 1px 9px;
+  border-left: 2px solid #dde1ea;
+  margin-bottom: 1px;
+  line-height: 1.3;
+}
+
+/* ── REFERENCES ── */
+.ref { margin-bottom: 8px; }
+.ref-n { font-size: 8pt; font-weight: 700; color: #1c1e26; }
+.ref-r { font-size: 7pt; color: #2255c4; font-weight: 600; line-height: 1.4; }
+.ref-e { font-size: 7pt; color: #888; margin-top: 1px; }
+
+/* ── MAIN SECTION HEADING ── */
+.msh {
+  font-size: 7pt;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #1a2744;
+  border-bottom: 2px solid #1a2744;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+  margin-top: 11px;
+}
+.msh:first-child { margin-top: 0; }
+
+/* ── PROFILE ── */
+.profile {
+  font-size: 8.8pt;
+  color: #444857;
+  line-height: 1.62;
+  border-left: 3px solid #c9a84c;
+  padding-left: 12px;
+  margin-bottom: 0;
+}
+
+/* ── JOB ── */
+.job { margin-bottom: 9px; padding-bottom: 9px; border-bottom: 1px dashed #dde1ea; }
+.job:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.job-hdr-table { width: 100%; border-collapse: collapse; margin-bottom: 2px; }
+.job-hdr-table td { vertical-align: middle; padding: 0; }
+.job-title { font-size: 9.5pt; font-weight: 700; color: #1c1e26; }
+.job-badge {
+  text-align: right;
+  white-space: nowrap;
+}
+.jb {
+  display: inline-block;
+  font-size: 7pt;
+  font-weight: 700;
+  background: #1a2744;
+  color: #fff;
+  padding: 2px 9px;
+  border-radius: 2px;
+  letter-spacing: 0.04em;
+}
+.jb.now { background: #c9a84c; color: #1a2744; }
+
+.job-co { font-size: 8pt; font-weight: 700; color: #2255c4; margin-bottom: 4px; }
+
+.bul { padding-left: 0; list-style: none; }
+.bul li {
+  font-size: 8pt;
+  color: #444857;
+  line-height: 1.38;
+  padding-left: 13px;
+  position: relative;
+  margin-bottom: 0;
+}
+.bul li:before {
+  content: '\25B8';
+  position: absolute;
+  left: 0;
+  color: #c9a84c;
+  font-size: 7pt;
+  top: 1px;
+}
+
+/* ── PROJECT CARDS (2-col table) ── */
+.proj-table { width: 100%; border-collapse: separate; border-spacing: 5px; margin: -5px; }
+.proj-td { vertical-align: top; width: 50%; }
+.proj-card {
+  background: #f4f5f8;
+  border: 1px solid #dde1ea;
+  border-top: 3px solid #1a2744;
+  padding: 6px 8px;
+  height: 100%;
+}
+.proj-n { font-size: 8.1pt; font-weight: 700; color: #1c1e26; margin-bottom: 1px; }
+.proj-award { font-size: 6.8pt; color: #c9a84c; font-weight: 700; margin-bottom: 2px; }
+.proj-d { font-size: 7.4pt; color: #555a6e; line-height: 1.36; margin-bottom: 4px; }
+.proj-tags { line-height: 1.75; }
+.ptag {
+  display: inline-block;
+  font-size: 6.8pt;
+  background: #1a2744;
+  color: #fff;
+  padding: 1px 6px 2px;
+  border-radius: 2px;
+  margin: 0 2px 2px 0;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:#1a2744;">
+  <tr>
+    <td style="padding: 18px 32px 14px;">
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td style="vertical-align:bottom;">
+            <div class="hdr-name">Jan Lawrence A. <span>Salazar</span></div>
+            <div class="hdr-role">Computer Programmer</div>
+            <table class="hdr-contact-table" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td><span class="dot"></span>+63-935-717-7423</td>
+                <td><span class="dot"></span>janlawrence10@gmail.com</td>
+              </tr>
+              <tr>
+                <td><span class="dot"></span>linkedin/jan-lawrence-salazar-034636264</td>
+                <td><span class="dot"></span>Philippines</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- BODY: sidebar + main -->
+<table class="body-table" border="0" cellspacing="0" cellpadding="0">
+<tr>
+
+  <!-- SIDEBAR -->
+  <td class="col-side">
+
+    <div class="sh">Technical Skills</div>
+
+    <div class="sk-cat">
+      <div class="sk-cat-name">Languages</div>
+      <div class="sk-tags">
+        <span class="sk-tag hi">PHP OOP</span>
+        <span class="sk-tag hi">JavaScript</span>
+        <span class="sk-tag">Progress 4GL</span>
+      </div>
+    </div>
+
+    <div class="sk-cat">
+      <div class="sk-cat-name">Frameworks</div>
+      <div class="sk-tags">
+        <span class="sk-tag hi">Laravel</span>
+        <span class="sk-tag hi">Vue.js</span>
+        <span class="sk-tag hi">Docker</span>
+        <span class="sk-tag">CodeIgniter</span>
+        <span class="sk-tag">Bootstrap</span>
+        <span class="sk-tag">React Native</span>
+      </div>
+    </div>
+
+    <div class="sk-cat">
+      <div class="sk-cat-name">Databases</div>
+      <div class="sk-tags">
+        <span class="sk-tag hi">MySQL</span>
+        <span class="sk-tag">PL/SQL</span>
+        <span class="sk-tag">SQLite</span>
+        <span class="sk-tag">phpMyAdmin</span>
+      </div>
+    </div>
+
+    <div class="sk-cat">
+      <div class="sk-cat-name">Platforms &amp; Tools</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Oracle APEX</span>
+        <span class="sk-tag">Oracle Fusion</span>
+        <span class="sk-tag">WordPress</span>
+        <span class="sk-tag">Git</span>
+        <span class="sk-tag">CPanel</span>
+        <span class="sk-tag">AJAX</span>
+      </div>
+    </div>
+
+    <div class="sk-cat">
+      <div class="sk-cat-name">APIs &amp; Integration</div>
+      <div class="sk-tags">
+        <span class="sk-tag">REST/JSON</span>
+        <span class="sk-tag">PHPMailer</span>
+        <span class="sk-tag">SMS API</span>
+        <span class="sk-tag">Leaflet.js</span>
+        <span class="sk-tag">Geolocation</span>
+      </div>
+    </div>
+
+    <div class="sh">Education</div>
+
+    <div class="edu">
+      <div class="edu-deg">BS Information Technology</div>
+      <div class="edu-school">University of Caloocan City</div>
+      <div class="edu-yr">2019 – 2023</div>
+      <div class="edu-honor">Cum Laude &middot; GWA 1.39</div>
+    </div>
+    <div class="edu">
+      <div class="edu-deg">Senior High School — STEM</div>
+      <div class="edu-school">World Citi Colleges</div>
+      <div class="edu-yr">2016 – 2018</div>
+    </div>
+
+    <div class="sh">Achievements</div>
+
+    <div class="ach">
+      <div class="ach-t">Civil Service Eligibility</div>
+      <div class="ach-s">Honor Graduate &middot; Nov 2023</div>
+    </div>
+    <div class="ach">
+      <div class="ach-t">APPCON2022 Finalist</div>
+      <div class="ach-s">OnSightJob Project</div>
+    </div>
+    <div class="ach">
+      <div class="ach-t">DOST Competition Finalist</div>
+    </div>
+
+    <div class="sh">Trainings</div>
+
+    <div class="tr-item">Vulnerability Management Operations</div>
+    <div class="tr-item">Incident Management Operations</div>
+    <div class="tr-item">Cyber Threat Landscape</div>
+    <div class="tr-item">Web 3.0 Fundamentals</div>
+    <div class="tr-item">AI Tools for Freelance Optimization</div>
+    <div class="tr-item">Artificial Intelligence (Intermediate)</div>
+    <div class="tr-item">Adobe Express Project Development</div>
+
+    <div class="sh">References</div>
+
+    <div class="ref">
+      <div class="ref-n">Darrel E. Enano</div>
+      <div class="ref-r">IT Team Leader<br>House of Investments, Inc.</div>
+      <div class="ref-e">darrel0716@gmail.com</div>
+    </div>
+    <div class="ref">
+      <div class="ref-n">John Russel Dellosa</div>
+      <div class="ref-r">IT Officer I / Lead Developer<br>DSWD</div>
+      <div class="ref-e">johnrusseldellosa25@gmail.com</div>
+    </div>
+
+  </td>
+
+  <!-- MAIN -->
+  <td class="col-main">
+
+    <div class="msh">Profile</div>
+    <p class="profile">Full-stack developer with 2+ years of enterprise experience across government and private sectors. Specializes in PHP Laravel, Vue.js, Oracle systems, and geospatial tools — delivering end-to-end solutions from database architecture to mobile API integration.</p>
+
+    <div class="msh">Work Experience</div>
+
+    <div class="job">
+      <table class="job-hdr-table"><tr>
+        <td><span class="job-title">Computer Programmer III</span></td>
+        <td class="job-badge"><span class="jb now">Feb 24, 2026 – Present</span></td>
+      </tr></table>
+      <div class="job-co">DSWD Field Office MIMAROPA — Dept. of Social Welfare and Development</div>
+      <ul class="bul">
+        <li>Leading sole development of PMIS (Performance Management Information System) — a Laravel + Vue.js application containerized with Docker for managing employee performance evaluation workflows.</li>
+        <li>Architecting REST API backend in PHP Laravel and Vue.js SPA frontend with Docker for consistent dev and deployment environments.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <table class="job-hdr-table"><tr>
+        <td><span class="job-title">IT Staff — Programmer</span></td>
+        <td class="job-badge"><span class="jb">Sep 2025 – Feb 23, 2026</span></td>
+      </tr></table>
+      <div class="job-co">Philippine Coconut Authority (PCA)</div>
+      <ul class="bul">
+        <li>Sole developer of PCA Ensures Program — full-stack Laravel app with disbursement voucher creation, multi-role encoding workflows, and RBAC for field officers and accountants.</li>
+        <li>Integrated Leaflet.js geospatial mapping to visualize enrolled farmer locations, project sites, and scanned tree data across regions.</li>
+        <li>Built RESTful API synced with React Native mobile app for real-time field data, farmer registration, and GPS tree scanning with offline support.</li>
+        <li>Automated voucher processing pipeline from field collection through CDO verification to check generation.</li>
+        <li>Authored full technical documentation: DB schemas, API endpoints, geospatial models, and workflow diagrams.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <table class="job-hdr-table"><tr>
+        <td><span class="job-title">IT Programmer — Production Support</span></td>
+        <td class="job-badge"><span class="jb">Jan 2024 – Sep 2025</span></td>
+      </tr></table>
+      <div class="job-co">House of Investments, Inc.</div>
+      <ul class="bul">
+        <li>Sole developer of Oracle APEX rating computation engine for the Personnel Assessment Form (PAF) — dynamic scoring, validation, and weighted totals.</li>
+        <li>Configured Oracle Fusion Invoicing &amp; Receipting for full BIR compliance including receipt generation and transaction accuracy.</li>
+        <li>Automated inventory tracking, order management, and financial reporting using Oracle Fusion ERP and OpenEdge 4GL.</li>
+        <li>Built AJAX-driven admin dashboards for real-time data visualization and barcode/shipping label integration.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <table class="job-hdr-table"><tr>
+        <td><span class="job-title">Software Developer Intern</span></td>
+        <td class="job-badge"><span class="jb">Jul – Oct 2022 &middot; 400 hrs</span></td>
+      </tr></table>
+      <div class="job-co">Motortrade Nationwide Corporation</div>
+      <ul class="bul">
+        <li>Built full-stack applications using PHP OOP, JavaScript, CodeIgniter, and MySQL across front-end and back-end workflows.</li>
+      </ul>
+    </div>
+
+    <div class="msh">Key Projects</div>
+
+    <table class="proj-table" border="0" cellspacing="6" cellpadding="0">
+      <tr>
+        <td class="proj-td">
+          <div class="proj-card">
+            <div class="proj-n">NorthCafe POS System</div>
+            <div class="proj-d">Full POS with RBAC auth, normalized MySQL schema, transaction-safe order engine, ingredient-mapping automation, and analytics dashboards with CSV/PDF export.</div>
+            <div class="proj-tags">
+              <span class="ptag">PHP OOP</span><span class="ptag">MySQL</span><span class="ptag">JS AJAX</span><span class="ptag">Bootstrap 5</span><span class="ptag">PHPMailer</span>
+            </div>
+          </div>
+        </td>
+        <td class="proj-td">
+          <div class="proj-card">
+            <div class="proj-n">OnSightJob Employment Portal</div>
+            <div class="proj-award">&#9733; APPCON2022 Finalist &middot; DOST Finalist</div>
+            <div class="proj-d">Employment platform with AR mobile job previews, Geolocation API for company mapping, and multi-factor auth via PHPMailer and SMS APIs.</div>
+            <div class="proj-tags">
+              <span class="ptag">PHP</span><span class="ptag">JS AJAX</span><span class="ptag">MySQL</span><span class="ptag">Geolocation API</span>
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td class="proj-td">
+          <div class="proj-card">
+            <div class="proj-n">WCC Alumni Tracking System</div>
+            <div class="proj-d">Web-based alumni platform with Email OTP &amp; SMS API verification, session-based auth, and SQL injection prevention.</div>
+            <div class="proj-tags">
+              <span class="ptag">PHP</span><span class="ptag">HTML/CSS</span><span class="ptag">JavaScript</span><span class="ptag">MySQL</span><span class="ptag">PHPMailer</span>
+            </div>
+          </div>
+        </td>
+        <td class="proj-td">
+          <div class="proj-card">
+            <div class="proj-n">JWC E-Commerce System</div>
+            <div class="proj-d">Full e-commerce system with cart, checkout, product management, optimized queries, and secure password-hashed user authentication.</div>
+            <div class="proj-tags">
+              <span class="ptag">PHP</span><span class="ptag">HTML/CSS</span><span class="ptag">JavaScript</span><span class="ptag">MySQL</span>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </table>
+
+  </td>
+</tr>
+</table>
+
+</body>
+</html>
